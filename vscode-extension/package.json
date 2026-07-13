@@ -1,0 +1,21 @@
+{
+  "name": "cross-ide-notify-vscode",
+  "displayName": "Cross-IDE Notify",
+  "publisher": "your-publisher",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": ["onStartupFinished"],
+  "description": "Cross-IDE notification support for long-running AI/LLM tasks, with VS Code status bar and native OS alerts.",
+  "main": "./out/extension.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch"
+  },
+  "categories": ["Other"],
+  "dependencies": {
+    "@cross-ide-notify/core": "file:../core",
+    "node-notifier": "^10.0.1"
+  }
+}

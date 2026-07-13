@@ -1,0 +1,28 @@
+{
+  "name": "cross-ide-notify",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "core",
+    "vscode-extension"
+  ],
+  "scripts": {
+    "bootstrap": "npm install",
+    "build": "npm run build --workspaces",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write \"**/*.{ts,md,json}\"",
+    "test": "echo \"No tests yet\""
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2",
+    "@types/node-notifier": "^8.0.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-import": "^2.30.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.5.0",
+    "vscode": "^1.1.37"
+  }
+}
